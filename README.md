@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Kishan  Kumar Sethi<br>🎯 Aspiring Data Scientist / Data Analyst with a strong foundation in Python, Statistics, SQL, and Machine Learning.<br>💡 Passionate about solving real-world problems using data and building end-to-end projects.<br>📊 Currently focusing on logic building, data analysis, and portfolio-ready projects.
+👋 Hi, I’m Kishan  Kumar Sethi<br>🎯 Aspiring Data Scientist  a strong foundation in Python, Statistics, SQL, and Machine Learning.<br>💡 Passionate about solving real-world problems using data and building end-to-end projects.<br>📊 Currently focusing on logic building, data analysis, and portfolio-ready projects.
 
 
 ## 🌐 Socials:
